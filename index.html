@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ngono Ngono Cécile Stéphane — Ingénieur Télécoms &amp; Développeur Full-stack</title>
+<meta name="description" content="Portfolio de Ngono Ngono Cécile Stéphane, Ingénieur Télécoms et Développeur Full-stack, fondateur de HubTech.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#accueil" class="brand"><img src="assets/img/hubtech-logo.png" alt="HubTech">HubTech</a>
+    <nav class="menu" id="menu">
+      <a href="#apropos" data-i18n="nav_apropos">À propos</a>
+      <a href="#competences" data-i18n="nav_competences">Compétences</a>
+      <a href="#projets" data-i18n="nav_projets">Projets</a>
+      <a href="#services" data-i18n="nav_services">Services</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:.9rem">
+      <div class="lang-toggle">
+        <button data-lang="fr" class="actif">FR</button>
+        <button data-lang="en">EN</button>
+      </div>
+      <button class="burger" id="burger" aria-label="Menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="accueil">
+  <div class="wrap hero-in">
+    <div>
+      <span class="hero-eyebrow">● <span data-i18n="hero_badge">Disponible pour de nouveaux projets</span></span>
+      <h1 data-i18n="hero_nom">Ngono Ngono <span>Cécile Stéphane</span></h1>
+      <p class="hero-titre-poste" data-i18n="hero_poste">Ingénieur Télécoms &amp; Développeur Full-stack — Fondateur de HubTech</p>
+      <p class="hero-tagline" data-i18n="hero_tagline">« Je ne fais pas juste du code — je construis des solutions qui changent des conditions de vie. »</p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-ciel" data-i18n="hero_cta_contact">Me contacter</a>
+        <a href="#projets" class="btn btn-ligne" data-i18n="hero_cta_projets">Voir mes projets</a>
+      </div>
+    </div>
+    <div class="hero-photo-wrap">
+      <img src="assets/img/photo-crop.jpg" alt="Ngono Ngono Cécile Stéphane">
+      <div class="hero-photo-ring"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== À PROPOS ===================== -->
+<section id="apropos">
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="apropos_eyebrow">À propos</p>
+    <h2 class="titre-section" data-i18n="apropos_titre">Mon parcours</h2>
+    <p class="soustitre-section" data-i18n="apropos_sous">Une double culture terrain et développement logiciel, construite étape par étape.</p>
+
+    <div class="mission-grille">
+      <div class="mission-carte">
+        <h3 data-i18n="mission_titre">Ma mission</h3>
+        <p data-i18n="mission_texte">Résoudre des problèmes concrets et apporter des solutions qui facilitent les conditions de vie — au croisement des télécommunications et du développement logiciel.</p>
+      </div>
+      <div class="mission-carte">
+        <h3 data-i18n="diff_titre">Ce qui me différencie</h3>
+        <p data-i18n="diff_texte">Une approche terrain (réseaux, infrastructure, intervention sur site) combinée à une vraie maîtrise du développement logiciel — je comprends aussi bien le câble que le code.</p>
+      </div>
+    </div>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-annee">2021</div>
+        <div class="tl-titre" data-i18n="tl_2021_titre">Stagiaire — SNH Cameroun</div>
+        <p class="tl-desc" data-i18n="tl_2021_desc">Première expérience en entreprise, découverte du secteur pétrolier national.</p>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-annee">2023</div>
+        <div class="tl-titre" data-i18n="tl_2023_titre">SUP'PTIC — Cycle ingénieur</div>
+        <p class="tl-desc" data-i18n="tl_2023_desc">Étudiant en cycle ingénieur, spécialité Informatique et Réseaux, depuis 2023.</p>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-annee">2024</div>
+        <div class="tl-titre" data-i18n="tl_2024_titre">TELEINFRA — Assistant ingénieur télécom</div>
+        <p class="tl-desc" data-i18n="tl_2024_desc">Assistant d'un ingénieur de télécommunication sur ses différentes interventions sur site.</p>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-annee">2025</div>
+        <div class="tl-titre" data-i18n="tl_2025_titre">CAMTEL — Stagiaire</div>
+        <p class="tl-desc" data-i18n="tl_2025_desc">Stage académique sur les secteurs CESIR, CTT et CERAF.</p>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-annee">2026</div>
+        <div class="tl-titre" data-i18n="tl_2026_titre">ODC Cameroun — Certifié</div>
+        <p class="tl-desc" data-i18n="tl_2026_desc">Certification obtenue auprès de l'Orange Digital Center Cameroun.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== COMPÉTENCES ===================== -->
+<section id="competences">
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="comp_eyebrow">Compétences</p>
+    <h2 class="titre-section" data-i18n="comp_titre">Stack technique</h2>
+    <p class="soustitre-section" data-i18n="comp_sous">Du frontend aux réseaux télécom, une palette large pour couvrir un projet de bout en bout.</p>
+
+    <div class="comp-grille">
+      <div class="comp-carte">
+        <h3><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg><span data-i18n="comp_frontend">Frontend</span></h3>
+        <div class="badges">
+          <span class="badge">React</span><span class="badge">Next.js</span><span class="badge">TypeScript</span>
+          <span class="badge">Tailwind CSS</span><span class="badge">CSS</span><span class="badge">Flutter</span>
+        </div>
+      </div>
+      <div class="comp-carte">
+        <h3><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0018 0V5"/><path d="M3 12a9 3 0 0018 0"/></svg><span data-i18n="comp_backend">Backend</span></h3>
+        <div class="badges">
+          <span class="badge">Node.js</span><span class="badge">Supabase</span><span class="badge">PHP</span>
+          <span class="badge">Firebase</span><span class="badge">SQL</span><span class="badge">MySQL</span><span class="badge">PostgreSQL</span>
+        </div>
+      </div>
+      <div class="comp-carte">
+        <h3><svg viewBox="0 0 24 24"><rect x="2" y="14" width="20" height="6" rx="1"/><path d="M6 14v-3M10 14v-6M14 14v-3M18 14V8"/></svg><span data-i18n="comp_reseau">Réseau &amp; Télécom</span></h3>
+        <div class="badges">
+          <span class="badge">OSPF</span><span class="badge">MPLS</span><span class="badge">VLAN</span>
+          <span class="badge">Cisco</span><span class="badge">eNSP</span>
+        </div>
+      </div>
+      <div class="comp-carte">
+        <h3><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg><span data-i18n="comp_systeme">Système &amp; Infrastructure</span></h3>
+        <div class="badges">
+          <span class="badge">Linux</span><span class="badge">VMware</span><span class="badge">DNS/DHCP</span>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="font-size:1rem;color:var(--muted);margin-bottom:1rem" data-i18n="domaines_titre">Domaines d'expertise</h3>
+    <div class="domaines-row">
+      <span class="domaine-badge">IoT / ESP32</span>
+      <span class="domaine-badge">Réseaux MPLS</span>
+      <span class="domaine-badge">OSPF</span>
+      <span class="domaine-badge">Bases de données</span>
+      <span class="domaine-badge">SCADA</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROJETS ===================== -->
+<section id="projets">
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="projets_eyebrow">Portfolio</p>
+    <h2 class="titre-section" data-i18n="projets_titre">Projets récents</h2>
+    <p class="soustitre-section" data-i18n="projets_sous">Des solutions concrètes, pensées pour des besoins réels au Cameroun.</p>
+
+    <div class="projets-grille">
+      <article class="projet-carte">
+        <div class="projet-img">
+          <img src="assets/img/projet-sentinellex.jpg" alt="Tableau de bord VolTa / Sentinelle X">
+          <span class="projet-tag" data-i18n="proj_volta_tag">IoT · Monitoring électrique</span>
+        </div>
+        <div class="projet-corps">
+          <h3 data-i18n="proj_volta_titre">VolTa / Sentinelle X</h3>
+          <p data-i18n="proj_volta_desc">Système IoT de supervision du réseau électrique, adapté au contexte camerounais.</p>
+        </div>
+      </article>
+
+      <article class="projet-carte">
+        <div class="projet-img">
+          <img src="assets/img/projet-pharmastock.jpg" alt="Tableau de bord PharmaStock">
+          <span class="projet-tag" data-i18n="proj_pharma_tag">Gestion d'officine</span>
+        </div>
+        <div class="projet-corps">
+          <h3 data-i18n="proj_pharma_titre">PharmaStock</h3>
+          <p data-i18n="proj_pharma_desc">Solution adaptée au contexte camerounais pour la gestion automatisée de stock et de caisse en pharmacie.</p>
+        </div>
+      </article>
+
+      <article class="projet-carte">
+        <div class="projet-img vide">
+          <svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="14" rx="2"/><path d="M2 10h20M7 15h4"/><path d="M8 6V4a2 2 0 012-2h4a2 2 0 012 2v2"/></svg>
+        </div>
+        <div class="projet-corps">
+          <h3 data-i18n="proj_netsoft_titre">Netsoft Banque</h3>
+          <p data-i18n="proj_netsoft_desc">Progiciel conçu pour accompagner les microfinances dans la gestion des comptes de leurs clients.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SERVICES ===================== -->
+<section id="services">
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="services_eyebrow">Services</p>
+    <h2 class="titre-section" data-i18n="services_titre">Ce que je peux faire pour vous</h2>
+    <p class="soustitre-section" data-i18n="services_sous">Du prototypage au déploiement, un accompagnement de bout en bout.</p>
+
+    <div class="services-grille">
+      <div class="service-carte">
+        <div class="service-icone"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+        <h3 data-i18n="serv_web_titre">Développement web &amp; mobile</h3>
+        <p data-i18n="serv_web_desc">Applications sur mesure, pensées pour vos besoins réels.</p>
+      </div>
+      <div class="service-carte">
+        <div class="service-icone"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg></div>
+        <h3 data-i18n="serv_iot_titre">Systèmes IoT</h3>
+        <p data-i18n="serv_iot_desc">Capteurs, supervision, monitoring temps réel.</p>
+      </div>
+      <div class="service-carte">
+        <div class="service-icone"><svg viewBox="0 0 24 24"><rect x="2" y="14" width="20" height="6" rx="1"/><path d="M6 14v-3M10 14v-6M14 14v-3M18 14V8"/></svg></div>
+        <h3 data-i18n="serv_reseau_titre">Conseil réseau &amp; télécom</h3>
+        <p data-i18n="serv_reseau_desc">Architecture, infrastructure, mise en œuvre.</p>
+      </div>
+      <div class="service-carte">
+        <div class="service-icone"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 7.2H22l-6 4.6 2.3 7.2-6.3-4.6-6.3 4.6 2.3-7.2-6-4.6h7.6z"/></svg></div>
+        <h3 data-i18n="serv_proto_titre">Prototypage</h3>
+        <p data-i18n="serv_proto_desc">De l'idée au produit testable, rapidement.</p>
+      </div>
+    </div>
+
+    <h3 style="font-size:1rem;color:var(--muted);margin-bottom:1rem;text-align:center" data-i18n="pourqui_titre">Pour qui ?</h3>
+    <div class="pour-qui">
+      <span class="domaine-badge">PME</span>
+      <span class="domaine-badge">Écoles</span>
+      <span class="domaine-badge">Institutions</span>
+      <span class="domaine-badge">Startups</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CV ===================== -->
+<section id="cv">
+  <div class="wrap">
+    <div class="cv-bloc">
+      <div>
+        <h3 data-i18n="cv_titre">Envie d'en savoir plus ?</h3>
+        <p data-i18n="cv_texte">Téléchargez mon CV complet au format PDF.</p>
+      </div>
+      <a href="assets/cv/CV-Cecile-Stephane-Ngono-Ngono.pdf" download class="btn btn-ciel" data-i18n="cv_bouton">Télécharger mon CV</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact">
+  <div class="wrap">
+    <p class="eyebrow" data-i18n="contact_eyebrow">Contact</p>
+    <h2 class="titre-section" data-i18n="contact_titre">Discutons de votre projet</h2>
+    <p class="soustitre-section" data-i18n="contact_sous">Disponible pour des missions freelance, des collaborations ou simplement échanger.</p>
+
+    <div class="contact-grille">
+      <a href="mailto:cecilestephane17@gmail.com" class="contact-carte">
+        <div class="contact-icone"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></div>
+        <div><div class="label" data-i18n="contact_email">Email</div><div class="valeur">cecilestephane17@gmail.com</div></div>
+      </a>
+      <a href="https://wa.me/237658924772" target="_blank" rel="noopener" class="contact-carte">
+        <div class="contact-icone"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
+        <div><div class="label" data-i18n="contact_whatsapp">WhatsApp</div><div class="valeur">+237 658 924 772</div></div>
+      </a>
+      <a href="tel:+237622552946" class="contact-carte">
+        <div class="contact-icone"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+        <div><div class="label" data-i18n="contact_appel">Appel</div><div class="valeur">+237 622 552 946</div></div>
+      </a>
+      <a href="https://www.linkedin.com/in/stephane-ngono-ngono-cecile-354b92396" target="_blank" rel="noopener" class="contact-carte">
+        <div class="contact-icone"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></div>
+        <div><div class="label" data-i18n="contact_linkedin">LinkedIn</div><div class="valeur">stephane-ngono-ngono-cecile</div></div>
+      </a>
+      <a href="https://github.com/cecilestephane17-tech" target="_blank" rel="noopener" class="contact-carte">
+        <div class="contact-icone"><svg viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></div>
+        <div><div class="label" data-i18n="contact_github">GitHub</div><div class="valeur">cecilestephane17-tech</div></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-in">
+    <div class="brand"><img src="assets/img/hubtech-logo.png" alt="HubTech" style="width:26px;height:26px">HubTech</div>
+    <p data-i18n="footer_texte">Ingénieur Télécoms &amp; Développeur Full-stack.</p>
+    <p>© <span id="annee"></span> Ngono Ngono Cécile Stéphane</p>
+  </div>
+</footer>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
